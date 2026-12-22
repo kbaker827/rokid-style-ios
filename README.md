@@ -1,5 +1,7 @@
 # Rokid Style AI
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 An iOS app that turns **Rokid Style** glasses into a hands-free AI assistant — no button presses, no screen interaction required.
 
 ## How it works
